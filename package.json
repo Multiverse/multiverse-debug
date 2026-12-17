@@ -46,7 +46,7 @@
     "react-syntax-highlighter": "^16.1.1",
     "typescript": "~5.9.3",
     "typescript-eslint": "^8.57.1",
-    "vite": "^7.3.1",
+    "vite": "^7.3.8",
     "wrangler": "^4.90.0"
   }
 }
